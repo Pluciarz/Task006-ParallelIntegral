@@ -27,7 +27,7 @@ namespace task006_parallelintegral.Mathematic
         {
             From = 0,
             To = 200000,
-            Resolution = 0.01
+            Resolution = 0.01,
             Integral = TrigonometricIntegralFunc
         };
 
