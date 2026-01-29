@@ -1,6 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace task006_parallelintegral.Models
 {
@@ -12,6 +10,8 @@ namespace task006_parallelintegral.Models
 
         public int To { get; set; }
         
-        public Func<double, double> Integral {  get; set; }
+        public Func<double, double> ?Integral {  get; set; }
+
+        public int ParallelismDegree { get; set; } = 0;
     }
 }
